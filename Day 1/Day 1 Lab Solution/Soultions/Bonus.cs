@@ -4,16 +4,26 @@
     {
         static void Bonus()
         {
+            Random random = new Random();
 
             do
             {
-                int randomNumber = new Random().Next(1, 101);
+                int randomNumber = random.Next(1, 101);
+                //Console.WriteLine(randomNumber);
                 int attempts = 0;
                 do
                 {
                     attempts++;
                     Console.Write("Guess the number between 1 and 100: ");
+
                     int userGuess = Convert.ToInt32(Console.ReadLine());
+
+                    if (userGuess < 1 || userGuess > 100)
+                    {
+                        Console.WriteLine("Please enter a number between 1 and 100.");
+                        continue;
+                    }
+
                     if (userGuess < randomNumber)
                     {
                         Console.WriteLine("Too Low");
@@ -24,17 +34,15 @@
                     }
                     else
                     {
-                        Console.WriteLine("Correct!");
-                        Console.WriteLine($"You guessed the number in {attempts} attempts.\n");
+                        Console.WriteLine($"Correct! You guessed it in {attempts} attempts.");
                         break;
                     }
                 } while (true);
 
-                string playAgain;
                 Console.Write("Do you want to play again? (yes/no): ");
-                playAgain = Console.ReadLine();
+                string playAgain = Console.ReadLine();
 
-                if (playAgain.ToLower() != "yes")
+                if (playAgain != "yes")
                 {
                     Console.WriteLine("Thank you for playing!");
                     break;
