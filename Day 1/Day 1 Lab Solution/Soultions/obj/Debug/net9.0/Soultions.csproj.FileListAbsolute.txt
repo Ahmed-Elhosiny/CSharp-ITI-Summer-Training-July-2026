@@ -1,0 +1,14 @@
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\bin\Debug\net9.0\Soultions.exe
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\bin\Debug\net9.0\Soultions.deps.json
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\bin\Debug\net9.0\Soultions.runtimeconfig.json
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\bin\Debug\net9.0\Soultions.dll
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\bin\Debug\net9.0\Soultions.pdb
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\obj\Debug\net9.0\Soultions.GeneratedMSBuildEditorConfig.editorconfig
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\obj\Debug\net9.0\Soultions.AssemblyInfoInputs.cache
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\obj\Debug\net9.0\Soultions.AssemblyInfo.cs
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\obj\Debug\net9.0\Soultions.csproj.CoreCompileInputs.cache
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\obj\Debug\net9.0\Soultions.dll
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\obj\Debug\net9.0\refint\Soultions.dll
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\obj\Debug\net9.0\Soultions.pdb
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\obj\Debug\net9.0\Soultions.genruntimeconfig.cache
+E:\ITI\ITI INSTRUCTOR\C# - ITI Summer Training (July 2026)\Day 1\Day 1 Lab Solution\Soultions\obj\Debug\net9.0\ref\Soultions.dll
