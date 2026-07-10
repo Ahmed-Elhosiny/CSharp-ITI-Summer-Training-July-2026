@@ -2,25 +2,6 @@
 {
     partial class Program
     {
-        /*
-         Simple calculator.
-Read:
-First Number
-Operator (+ - * /)
-Second Number
-
-        Use switch to perform the operation.
-
-Example
-
-10
-*
-5
-
-Result = 50
-
-         */
-
         static void Exercise6()
         {
             Console.Write("Enter first number: ");
